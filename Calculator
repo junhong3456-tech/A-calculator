@@ -1,0 +1,33 @@
+while True:
+    num1 = input("Enter a number: ")
+    num2 = input("Enter another number: ")
+    try:
+        num1 = int(num1)
+        num2 = int(num2)
+    except ValueError:
+        print('''Error! Please only input numbers.
+        ''')
+        continue
+
+    operation = input("Choose an operation (+, -, *, /): ")
+    if operation == "+":
+        result = num1 + num2
+    elif operation == "-":
+        result = num1 - num2
+    elif operation == "*":
+        result = num1 * num2
+    elif operation == "/":
+        if num2 !=0:
+            result = num1 / num2
+        else:
+            print("Error! Cannot divide by zero")
+            result= "-"
+    else:
+        print("Please enter a valid number.")
+        result = "-"
+    print("Result:", result)
+
+    y_n = input("Continue? (y/n): ")
+    if y_n != "y":
+        print("Goodbye")
+        break
